@@ -1,0 +1,46 @@
+html{
+        height: 100%;
+        width: 100%;
+}
+
+@font-face {
+    font-family: 'oliver';
+    src: url(Oliver-Regular.ttf) format('truetype');
+}
+
+h1{
+    color:#FDACAC;
+    text-align: center;
+}
+
+body{
+    background-color:#5A0E24;
+    font-family: 'oliver';
+}
+
+.cat{
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.answerbuttons{
+    text-align: center;
+    word-spacing: 20px;
+}
+
+.link{
+    text-decoration: none;
+    color: #ff5151;
+    padding: 20px 30px;
+    border: 2px solid #ff5151;
+    border-radius: 5px;
+    background-color: #F6F0D7;
+}
+
+a:hover{
+    color: darkred;
+    border: 2px solid darkred;
+}
